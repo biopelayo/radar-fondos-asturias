@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-03T07:00:05.308669+00:00",
-  "checkedAt": "2026-12-03T07:00:05.308669+00:00",
+  "checkedAt": "2026-12-03T15:00:04.354028+00:00",
   "notice": "Metadatos públicos. Verifique siempre las bases y la sede electrónica antes de actuar.",
   "sources": {
     "BDNS": "official-api",
@@ -13,32 +13,35 @@
       "status": "ok",
       "count": 656,
       "collectedCount": 169,
-      "checkedAt": "2026-12-03T07:00:05.308669+00:00",
-      "lastSuccessAt": "2026-12-03T07:00:05.308669+00:00"
+      "checkedAt": "2026-12-03T15:00:04.354028+00:00",
+      "lastSuccessAt": "2026-12-03T15:00:04.354028+00:00"
     },
     "BOE": {
       "status": "ok",
       "count": 720,
       "collectedCount": 16,
-      "checkedAt": "2026-12-03T07:00:05.308669+00:00",
-      "lastSuccessAt": "2026-12-03T07:00:05.308669+00:00"
+      "checkedAt": "2026-12-03T15:00:04.354028+00:00",
+      "lastSuccessAt": "2026-12-03T15:00:04.354028+00:00"
     },
     "BOPA": {
       "status": "ok",
       "count": 378,
       "collectedCount": 11,
-      "checkedAt": "2026-12-03T07:00:05.308669+00:00",
-      "lastSuccessAt": "2026-12-03T07:00:05.308669+00:00"
+      "checkedAt": "2026-12-03T15:00:04.354028+00:00",
+      "lastSuccessAt": "2026-12-03T15:00:04.354028+00:00"
     },
     "UE": {
-      "status": "ok",
+      "status": "error",
       "count": 73,
-      "collectedCount": 73,
-      "checkedAt": "2026-12-03T07:00:05.308669+00:00",
-      "lastSuccessAt": "2026-12-03T07:00:05.308669+00:00"
+      "collectedCount": 0,
+      "checkedAt": "2026-12-03T15:00:04.354028+00:00",
+      "lastSuccessAt": "2026-12-03T07:00:05.308669+00:00",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
     }
   },
-  "errors": [],
+  "errors": [
+    "UE: HTTPError: HTTP Error 504: Gateway Timeout"
+  ],
   "opportunities": [
     {
       "id": "bopa-2026-09869",
