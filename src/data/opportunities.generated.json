@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-07T15:00:04.600696+00:00",
-  "checkedAt": "2026-12-07T15:00:04.600696+00:00",
+  "checkedAt": "2026-12-08T07:00:05.613291+00:00",
   "notice": "Metadatos públicos. Verifique siempre las bases y la sede electrónica antes de actuar.",
   "sources": {
     "BDNS": "official-api",
@@ -11,34 +11,37 @@
   "sourceStatus": {
     "BDNS": {
       "status": "ok",
-      "count": 681,
-      "collectedCount": 111,
-      "checkedAt": "2026-12-07T15:00:04.600696+00:00",
-      "lastSuccessAt": "2026-12-07T15:00:04.600696+00:00"
+      "count": 691,
+      "collectedCount": 103,
+      "checkedAt": "2026-12-08T07:00:05.613291+00:00",
+      "lastSuccessAt": "2026-12-08T07:00:05.613291+00:00"
     },
     "BOE": {
       "status": "ok",
-      "count": 740,
-      "collectedCount": 2,
-      "checkedAt": "2026-12-07T15:00:04.600696+00:00",
-      "lastSuccessAt": "2026-12-07T15:00:04.600696+00:00"
+      "count": 743,
+      "collectedCount": 3,
+      "checkedAt": "2026-12-08T07:00:05.613291+00:00",
+      "lastSuccessAt": "2026-12-08T07:00:05.613291+00:00"
     },
     "BOPA": {
-      "status": "ok",
+      "status": "error",
       "count": 384,
-      "collectedCount": 6,
-      "checkedAt": "2026-12-07T15:00:04.600696+00:00",
-      "lastSuccessAt": "2026-12-07T15:00:04.600696+00:00"
+      "collectedCount": 0,
+      "checkedAt": "2026-12-08T07:00:05.613291+00:00",
+      "lastSuccessAt": "2026-12-07T15:00:04.600696+00:00",
+      "error": "ValueError: BOPA response contained no recognizable gazette entries"
     },
     "UE": {
       "status": "ok",
       "count": 73,
       "collectedCount": 73,
-      "checkedAt": "2026-12-07T15:00:04.600696+00:00",
-      "lastSuccessAt": "2026-12-07T15:00:04.600696+00:00"
+      "checkedAt": "2026-12-08T07:00:05.613291+00:00",
+      "lastSuccessAt": "2026-12-08T07:00:05.613291+00:00"
     }
   },
-  "errors": [],
+  "errors": [
+    "BOPA: ValueError: BOPA response contained no recognizable gazette entries"
+  ],
   "opportunities": [
     {
       "id": "bopa-2026-09869",
@@ -23294,6 +23297,66 @@
       "demo": false
     },
     {
+      "id": "bdns-947141",
+      "title": "Resolución de la Vicerrectora de Investigación de la Universidad de Oviedo para la contratación de personal investigador y técnico de apoyo, según artículo 23.bis de la Ley 14/2011 de la Ciencia, la Tecnología y la Innovación (Noviembre Extra 6)",
+      "issuer": "UNIVERSIDAD DE OVIEDO",
+      "source": "BDNS",
+      "sourceRef": "947141",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "UNIVERSIDAD DE OVIEDO",
+      "publishedAt": "2026-12-07",
+      "deadline": "2026-12-07",
+      "deadlineVerified": false,
+      "amount": 139943,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 66,
+      "state": "nueva",
+      "summary": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA · Acuerdo de 28 de julio de 2023, del Consejo de Gobierno de la Universidad de Oviedo, por el que se aprueba el Reglamento para la contratación de personal investigador y técnico de apoyo conforme a las modalidades de la Ley 14/2011, de la C.T.I",
+      "fitReasons": [
+        "Coincide con: ciencia y salud, docencia.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-947141-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-07",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "ciencia y salud",
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
       "id": "bdns-946529",
       "title": "Resolución de la Vicerrectora de Investigación de la Universidad de Oviedo para la contratación de personal investigador y técnico de apoyo, según artículo 23.bis de la Ley 14/2011 de la Ciencia, la Tecnología y la Innovación (Noviembre  Extra 3 - 2026)",
       "issuer": "UNIVERSIDAD DE OVIEDO",
@@ -34826,6 +34889,65 @@
       "demo": false
     },
     {
+      "id": "boe-boe-a-2026-25818",
+      "title": "Resolución de 26 de noviembre de 2026, de la Presidencia de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se publica el Convenio con la Fundación Francisco Luzón y la Fundación «La Caixa», en el marco de la convocatoria «Health Research Call 2026».",
+      "issuer": "Convenios",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-25818",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25818",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-08",
+      "deadline": "2026-12-08",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 57,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: ciencia y salud.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-25818-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-08",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25818"
+        }
+      ],
+      "tags": [
+        "ciencia y salud"
+      ],
+      "demo": false
+    },
+    {
       "id": "boe-boe-b-2026-39835",
       "title": "Anuncio de licitación de: Consejo Rector de CASA 47 Entidad Pública Empresarial. Objeto: Obras de construcción de edificio de vivienda pública para alquiler asequible en la Parcela P2 del \"Cuartel de Ingenieros\", en Valencia. Expediente: 133207.",
       "issuer": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
@@ -42742,6 +42864,301 @@
       ],
       "tags": [
         "turismo"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bdns-947239",
+      "title": "SELECCIÓN DE PARTICIPANTES PARA PROGRAMAS INTENSIVOS COMBINADOS (BLENDED INTENSIVE PROGRAMMES/BIPS) EN OTRAS INSTITUCIONES SOCIAS DURANTE 2027 A TRAVÉS DEL PROGRAMA DE MOVILIDAD ERASMUS+ DE LA UNIVERSIDAD DE ALICANTE",
+      "issuer": "UNIVERSIDAD DE ALICANTE",
+      "source": "BDNS",
+      "sourceRef": "947239",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "UNIVERSIDAD DE ALICANTE",
+      "publishedAt": "2026-12-07",
+      "deadline": "2026-12-23",
+      "deadlineVerified": true,
+      "amount": 55000,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 54,
+      "state": "nueva",
+      "summary": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA · SELECCIÓN DE PARTICIPANTES PARA PROGRAMAS INTENSIVOS COMBINADOS (BLENDED INTENSIVE PROGRAMMES/BIPS) EN OTRAS INSTITUCIONES SOCIAS DURANTE 2027 A TRAVÉS DEL PROGRAMA DE MOVILIDAD ERASMUS+ DE LA UNIVERSIDAD DE ALICANTE",
+      "fitReasons": [
+        "Coincide con: docencia.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "cumple",
+          "evidence": "Dato oficial extraído"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-947239-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-07",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bdns-947238",
+      "title": "VI CONVOCATORIA DE POESÍA DE LA PLATAFORMA INTERACTUA - UNIVERSIDAD DE ALICANTE",
+      "issuer": "UNIVERSIDAD DE ALICANTE",
+      "source": "BDNS",
+      "sourceRef": "947238",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "UNIVERSIDAD DE ALICANTE",
+      "publishedAt": "2026-12-07",
+      "deadline": "2027-01-27",
+      "deadlineVerified": true,
+      "amount": 525,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 54,
+      "state": "nueva",
+      "summary": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA · VI CONVOCATORIA DE POESÍA DE LA PLATAFORMA INTERACTUA - UNIVERSIDAD DE ALICANTE",
+      "fitReasons": [
+        "Coincide con: docencia.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "cumple",
+          "evidence": "Dato oficial extraído"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-947238-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-07",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bdns-947172",
+      "title": "RESOLUCIÓN de la Conselleria de Educación, Cultura y Universidades, por la que se convocan subvenciones para financiar la organización de proyectos culturales y artísticos, y para la preservación de las tradiciones populares.",
+      "issuer": "SECRETARÍA AUTONÓMICA DE CULTURA",
+      "source": "BDNS",
+      "sourceRef": "947172",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "COMUNITAT VALENCIANA",
+      "publishedAt": "2026-12-07",
+      "deadline": "2026-12-28",
+      "deadlineVerified": true,
+      "amount": 125000,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 54,
+      "state": "nueva",
+      "summary": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA · RESOLUCIÓN de 24 de julio de 2025, por la que se aprueban las bases reguladoras para la concesión de subvenciones para la organización de proyectos culturales y artísticos, y para la preservación de las tradiciones populares.",
+      "fitReasons": [
+        "Coincide con: docencia.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "cumple",
+          "evidence": "Dato oficial extraído"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-947172-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-07",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bdns-947171",
+      "title": "RESOLUCIÓN de la Conselleria de Educación, Cultura y Universidades, por la que se convocan subvenciones para financiar la organización de proyectos culturales y artísticos, y para la preservación de las tradiciones populares.",
+      "issuer": "SECRETARÍA AUTONÓMICA DE CULTURA",
+      "source": "BDNS",
+      "sourceRef": "947171",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "COMUNITAT VALENCIANA",
+      "publishedAt": "2026-12-07",
+      "deadline": "2026-12-28",
+      "deadlineVerified": true,
+      "amount": 250000,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 54,
+      "state": "nueva",
+      "summary": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA · RESOLUCIÓN de 24 de julio de 2025, por la que se aprueban las bases reguladoras para la concesión de subvenciones para la organización de proyectos culturales y artísticos, y para la preservación de las tradiciones populares.",
+      "fitReasons": [
+        "Coincide con: docencia.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "cumple",
+          "evidence": "Dato oficial extraído"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-947171-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-07",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bdns-947143",
+      "title": "Resol. 2026/1658, de 3 de diciembre del Concejal delegado de Comercio del Ayuntamiento de Jijona, por la que se aprueba la convocatoria del XX Concurso de Decoración Navideña 2026. Exp. 2026/1452",
+      "issuer": "AYUNTAMIENTO DE JIJONA/XIXONA",
+      "source": "BDNS",
+      "sourceRef": "947143",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "JIJONA/XIXONA",
+      "publishedAt": "2026-12-07",
+      "deadline": "2026-12-14",
+      "deadlineVerified": true,
+      "amount": 1200,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 54,
+      "state": "nueva",
+      "summary": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA, PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA, PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA · Bases de ejecución del presupuesto y convocatoria específica.",
+      "fitReasons": [
+        "Coincide con: comercio.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "cumple",
+          "evidence": "Dato oficial extraído"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-947143-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-07",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "comercio"
       ],
       "demo": false
     },
@@ -64560,6 +64977,125 @@
       "demo": false
     },
     {
+      "id": "bdns-947247",
+      "title": "Convocatoria de ayudas de formación de profesorado universitario para áreas con déficit estructural de personal acreditado de medicina y enfermería (FPU-MEIN-CAIB 2027), así como las correspondientes subvenciones para tasas académicas",
+      "issuer": "DIRECCIÓN GENERAL DE UNIVERSIDADES, INVESTIGACIÓN Y ENSEÑANZAS ARTÍSTICAS SUPERIORES",
+      "source": "BDNS",
+      "sourceRef": "947247",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "ILLES BALEARS",
+      "publishedAt": "2026-12-08",
+      "deadline": "2027-02-26",
+      "deadlineVerified": true,
+      "amount": 554301,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 50,
+      "state": "nueva",
+      "summary": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA, PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA · Orden 20/2025, de 9 de julio, del consejero de Educación y Universidades por la cual se establecen las bases reguladoras de las subvenciones en materia de educación y universidades",
+      "fitReasons": [
+        "Coincide con: ciencia y salud, docencia.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "cumple",
+          "evidence": "Dato oficial extraído"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-947247-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-08",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "ciencia y salud",
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bdns-947169",
+      "title": "RESOLUCIÓN de la Conselleria de Educación, Cultura y Universidades, por la que se convocan subvenciones para financiar la organización de proyectos culturales y artísticos, y para la preservación de las tradiciones populares.",
+      "issuer": "SECRETARÍA AUTONÓMICA DE CULTURA",
+      "source": "BDNS",
+      "sourceRef": "947169",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "COMUNITAT VALENCIANA",
+      "publishedAt": "2026-12-07",
+      "deadline": "2026-12-28",
+      "deadlineVerified": true,
+      "amount": 1004000,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 50,
+      "state": "nueva",
+      "summary": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA · RESOLUCIÓN de 24 de julio de 2025, por la que se aprueban las bases reguladoras para la concesión de subvenciones para la organización de proyectos culturales y artísticos, y para la preservación de las tradiciones populares.",
+      "fitReasons": [
+        "Coincide con: docencia.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "cumple",
+          "evidence": "Dato oficial extraído"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-947169-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-07",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
       "id": "bdns-947050",
       "title": "Resolución de 4 de dciembre de 2026, por la que se convocan, subvenciones reguladas en la Orden de 23 de noviembre de 2021,  lpara proyectos de investigación de riesgos laborales",
       "issuer": "INSTITUTO ANDALUZ DE PREVENCIÓN DE RIESGOS LABORALES",
@@ -68688,6 +69224,125 @@
       ],
       "tags": [
         "autónomos"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bdns-947248",
+      "title": "Convocatoria de ayudas de formación de profesorado universitario (FPU) para áreas con déficit estructural de personal acreditado, así como las correspondientes subvenciones para tasas académicas (FPU-CAIB 2027)",
+      "issuer": "DIRECCIÓN GENERAL DE UNIVERSIDADES, INVESTIGACIÓN Y ENSEÑANZAS ARTÍSTICAS SUPERIORES",
+      "source": "BDNS",
+      "sourceRef": "947248",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "ILLES BALEARS",
+      "publishedAt": "2026-12-08",
+      "deadline": "2026-12-08",
+      "deadlineVerified": false,
+      "amount": 728581,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 47,
+      "state": "nueva",
+      "summary": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA, PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA · Orden 20/2025, de 9 de julio, del consejero de Educación y Universidades por la cual se establecen las bases reguladoras de las subvenciones en materia de educación y universidades",
+      "fitReasons": [
+        "Coincide con: ciencia y salud, docencia.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-947248-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-08",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "ciencia y salud",
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "boe-boe-a-2026-25761",
+      "title": "Resolución 160/38476/2026, de 30 de noviembre, de la Jefatura de Enseñanza de la Guardia Civil, por la que se modifica la Resolución 160/38417/2026, de 6 de octubre, por la que se publica la relación de aspirantes propuestos/as para ingresar como alumnos y alumnas de la convocatoria de pruebas selectivas para el ingreso en los centros docentes de formación, para la incorporación a la Escala de Cabos y Guardias del Cuerpo de la Guardia Civil.",
+      "issuer": "Cuerpo de la Guardia Civil",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-25761",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25761",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-08",
+      "deadline": "2026-12-08",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 47,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: docencia.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-25761-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-08",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25761"
+        }
+      ],
+      "tags": [
+        "docencia"
       ],
       "demo": false
     },
@@ -96969,6 +97624,124 @@
       ],
       "tags": [
         "turismo"
+      ],
+      "demo": false
+    },
+    {
+      "id": "boe-boe-a-2026-25756",
+      "title": "Resolución de 1 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 21 de octubre de 2026.",
+      "issuer": "Destinos",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-25756",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25756",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-08",
+      "deadline": "2026-12-08",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 42,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: por clasificar.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-25756-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-08",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25756"
+        }
+      ],
+      "tags": [
+        "por clasificar"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bdns-947192",
+      "title": "Ayudas a entidades locales para la transición energética 2027",
+      "issuer": "DEPARTAMENTO DE INDUSTRIA Y DE TRANSICION ECOLOGICA Y DIGITAL EMPRESARIAL",
+      "source": "BDNS",
+      "sourceRef": "947192",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "COMUNIDAD FORAL DE NAVARRA",
+      "publishedAt": "2026-12-07",
+      "deadline": "2026-12-07",
+      "deadlineVerified": false,
+      "amount": 2500000,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 42,
+      "state": "nueva",
+      "summary": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA · Resolución 341E/2026, de 29 de noviembre, de la Directora General de Transición Energética y Digital, I+D+i empresarial y Emprendimiento",
+      "fitReasons": [
+        "Coincide con: por clasificar.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-947192-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-07",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "por clasificar"
       ],
       "demo": false
     },
