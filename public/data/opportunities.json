@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-24T15:00:05.902972+00:00",
-  "checkedAt": "2026-12-24T15:00:05.902972+00:00",
+  "checkedAt": "2026-12-25T07:00:06.529912+00:00",
   "notice": "Metadatos públicos. Verifique siempre las bases y la sede electrónica antes de actuar.",
   "sources": {
     "BDNS": "official-api",
@@ -11,34 +11,37 @@
   "sourceStatus": {
     "BDNS": {
       "status": "ok",
-      "count": 990,
-      "collectedCount": 249,
-      "checkedAt": "2026-12-24T15:00:05.902972+00:00",
-      "lastSuccessAt": "2026-12-24T15:00:05.902972+00:00"
+      "count": 994,
+      "collectedCount": 238,
+      "checkedAt": "2026-12-25T07:00:06.529912+00:00",
+      "lastSuccessAt": "2026-12-25T07:00:06.529912+00:00"
     },
     "BOE": {
       "status": "ok",
-      "count": 917,
-      "collectedCount": 12,
-      "checkedAt": "2026-12-24T15:00:05.902972+00:00",
-      "lastSuccessAt": "2026-12-24T15:00:05.902972+00:00"
+      "count": 920,
+      "collectedCount": 3,
+      "checkedAt": "2026-12-25T07:00:06.529912+00:00",
+      "lastSuccessAt": "2026-12-25T07:00:06.529912+00:00"
     },
     "BOPA": {
       "status": "ok",
       "count": 458,
       "collectedCount": 3,
-      "checkedAt": "2026-12-24T15:00:05.902972+00:00",
-      "lastSuccessAt": "2026-12-24T15:00:05.902972+00:00"
+      "checkedAt": "2026-12-25T07:00:06.529912+00:00",
+      "lastSuccessAt": "2026-12-25T07:00:06.529912+00:00"
     },
     "UE": {
-      "status": "ok",
+      "status": "error",
       "count": 73,
-      "collectedCount": 73,
-      "checkedAt": "2026-12-24T15:00:05.902972+00:00",
-      "lastSuccessAt": "2026-12-24T15:00:05.902972+00:00"
+      "collectedCount": 0,
+      "checkedAt": "2026-12-25T07:00:06.529912+00:00",
+      "lastSuccessAt": "2026-12-24T15:00:05.902972+00:00",
+      "error": "TimeoutError: The read operation timed out"
     }
   },
-  "errors": [],
+  "errors": [
+    "UE: TimeoutError: The read operation timed out"
+  ],
   "opportunities": [
     {
       "id": "bopa-2026-10275",
@@ -8714,6 +8717,66 @@
       "demo": false
     },
     {
+      "id": "bdns-951815",
+      "title": "Convocatoria Pyme Global 2027 - Visita a la Feria FRUIT LOGÍSTICA (Berlín) para empresas y autónomos de la provincia de Cádiz",
+      "issuer": "CÁMARA DE COMERCIO DE CÁDIZ",
+      "source": "BDNS",
+      "sourceRef": "951815",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "autoempleo",
+      "territory": "CÁMARA DE COMERCIO DE CÁDIZ",
+      "publishedAt": "2026-12-24",
+      "deadline": "2027-01-18",
+      "deadlineVerified": true,
+      "amount": 8879,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 77,
+      "state": "nueva",
+      "summary": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA · Convocatoria Pyme Global 2027",
+      "fitReasons": [
+        "Coincide con: autónomos, comercio.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "cumple",
+          "evidence": "Dato oficial extraído"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-951815-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-24",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "autónomos",
+        "comercio"
+      ],
+      "demo": false
+    },
+    {
       "id": "bopa-2026-10357",
       "title": "Extracto de la Resolución de 14 de diciembre de 2026, de la Vicerrectora de Investigación de la Universidad de Oviedo, por la que se convoca concurso público para la contratación de personal, con carácter temporal (contrato predoctoral) para la realización de proyectos de investigación científica y técnica con cargo a fondos de investigación (convocatoria diciembre extra 6).",
       "issuer": "Principado de Asturias",
@@ -14387,11 +14450,11 @@
       "issuer": "Principado de Asturias",
       "source": "BOPA",
       "sourceRef": "2026-10400",
-      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10400&p_r_p_dispositionReference=2026-10400&p_r_p_dispositionDate=24%2F12%2F2026",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10400&p_r_p_dispositionReference=2026-10400&p_r_p_dispositionDate=25%2F12%2F2026",
       "kind": "subvención",
       "territory": "Asturias",
-      "publishedAt": "2026-12-24",
-      "deadline": "2026-12-24",
+      "publishedAt": "2026-12-25",
+      "deadline": "2026-12-25",
       "deadlineVerified": false,
       "amount": 0,
       "aidIntensity": "Cuantía y condiciones por verificar",
@@ -14430,9 +14493,9 @@
           "id": "BOPA-2026-10400-official",
           "source": "BOPA",
           "label": "Publicación oficial",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "verified": true,
-          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10400&p_r_p_dispositionReference=2026-10400&p_r_p_dispositionDate=24%2F12%2F2026"
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10400&p_r_p_dispositionReference=2026-10400&p_r_p_dispositionDate=25%2F12%2F2026"
         }
       ],
       "tags": [
@@ -14447,11 +14510,11 @@
       "issuer": "Principado de Asturias",
       "source": "BOPA",
       "sourceRef": "2026-10405",
-      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10405&p_r_p_dispositionReference=2026-10405&p_r_p_dispositionDate=24%2F12%2F2026",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10405&p_r_p_dispositionReference=2026-10405&p_r_p_dispositionDate=25%2F12%2F2026",
       "kind": "premio",
       "territory": "Asturias",
-      "publishedAt": "2026-12-24",
-      "deadline": "2026-12-24",
+      "publishedAt": "2026-12-25",
+      "deadline": "2026-12-25",
       "deadlineVerified": false,
       "amount": 0,
       "aidIntensity": "Cuantía y condiciones por verificar",
@@ -14490,9 +14553,9 @@
           "id": "BOPA-2026-10405-official",
           "source": "BOPA",
           "label": "Publicación oficial",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "verified": true,
-          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10405&p_r_p_dispositionReference=2026-10405&p_r_p_dispositionDate=24%2F12%2F2026"
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10405&p_r_p_dispositionReference=2026-10405&p_r_p_dispositionDate=25%2F12%2F2026"
         }
       ],
       "tags": [
@@ -31098,16 +31161,134 @@
       "demo": false
     },
     {
+      "id": "boe-boe-a-2026-27169",
+      "title": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Llanera (Asturias), referente a la convocatoria para proveer una plaza.",
+      "issuer": "Personal funcionario y laboral",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-27169",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27169",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-25",
+      "deadline": "2026-12-25",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 62,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-27169-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-25",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27169"
+        }
+      ],
+      "tags": [
+        "Asturias"
+      ],
+      "demo": false
+    },
+    {
+      "id": "boe-boe-a-2026-27171",
+      "title": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Pravia (Asturias), referente a la convocatoria para proveer varias plazas.",
+      "issuer": "Personal funcionario y laboral",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-27171",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27171",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-25",
+      "deadline": "2026-12-25",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 62,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-27171-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-25",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27171"
+        }
+      ],
+      "tags": [
+        "Asturias"
+      ],
+      "demo": false
+    },
+    {
       "id": "bopa-2026-10586",
       "title": "Resolución de 17 de diciembre de 2026, del Servicio Público de Empleo del Principado de Asturias, por la que se dispone el gasto y conceden subvenciones a entidades promotoras para la ejecución de proyectos innovadores de inclusión sociolaboral en el ámbito territorial del Principado de Asturias en el ejercicio 2026-2027, al haberse liberado crédito suficiente a consecuencia de la renuncia de una de las entidades beneficiarias.",
       "issuer": "Principado de Asturias",
       "source": "BOPA",
       "sourceRef": "2026-10586",
-      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10586&p_r_p_dispositionReference=2026-10586&p_r_p_dispositionDate=24%2F12%2F2026",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10586&p_r_p_dispositionReference=2026-10586&p_r_p_dispositionDate=25%2F12%2F2026",
       "kind": "subvención",
       "territory": "Asturias",
-      "publishedAt": "2026-12-24",
-      "deadline": "2026-12-24",
+      "publishedAt": "2026-12-25",
+      "deadline": "2026-12-25",
       "deadlineVerified": false,
       "amount": 0,
       "aidIntensity": "Cuantía y condiciones por verificar",
@@ -31146,9 +31327,9 @@
           "id": "BOPA-2026-10586-official",
           "source": "BOPA",
           "label": "Publicación oficial",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "verified": true,
-          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10586&p_r_p_dispositionReference=2026-10586&p_r_p_dispositionDate=24%2F12%2F2026"
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10586&p_r_p_dispositionReference=2026-10586&p_r_p_dispositionDate=25%2F12%2F2026"
         }
       ],
       "tags": [
@@ -118770,6 +118951,65 @@
       "demo": false
     },
     {
+      "id": "bdns-951840",
+      "title": " Convocatoria 2027 ayudas a personas productoras agroalimentarias que comercialicen en canales cortos en Navarra, acogidas al régimen de minimis",
+      "issuer": "DEPARTAMENTO DE DESARROLLO RURAL Y MEDIO AMBIENTE",
+      "source": "BDNS",
+      "sourceRef": "951840",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "COMUNIDAD FORAL DE NAVARRA",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-24",
+      "deadlineVerified": false,
+      "amount": 105000,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 46,
+      "state": "nueva",
+      "summary": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA · Ayudas a personas productoras agroalimentarias que comercialicen en canales cortos en Navarra",
+      "fitReasons": [
+        "Coincide con: rural.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-951840-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-24",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "rural"
+      ],
+      "demo": false
+    },
+    {
       "id": "bdns-950548",
       "title": "Ayudas a la contratación de personal especializado en transferencia y valorización del conocimiento 2027",
       "issuer": "DEPARTAMENTO DE UNIVERSIDAD, INNOVACION Y TRANSFORMACION DIGITAL",
@@ -126858,6 +127098,183 @@
       ],
       "tags": [
         "turismo"
+      ],
+      "demo": false
+    },
+    {
+      "id": "boe-boe-a-2026-27155",
+      "title": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 2 de septiembre de 2026.",
+      "issuer": "Destinos",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-27155",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27155",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-25",
+      "deadline": "2026-12-25",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 42,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: por clasificar.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-27155-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-25",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27155"
+        }
+      ],
+      "tags": [
+        "por clasificar"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bdns-951829",
+      "title": "Convocatoria 2027 de ayudas a la Cooperación para la promoción de los productos agrícolas y alimenticios en los regímenes de calidad, en el marco del Plan Estratégico de la Política Agraria Común (PEPAC)",
+      "issuer": "DEPARTAMENTO DE DESARROLLO RURAL Y MEDIO AMBIENTE",
+      "source": "BDNS",
+      "sourceRef": "951829",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "COMUNIDAD FORAL DE NAVARRA",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-24",
+      "deadlineVerified": false,
+      "amount": 1500000,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 42,
+      "state": "nueva",
+      "summary": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA · Convocatoria 2027 de las ayudas previstas  en la intervención 7132 “Cooperación para la promoción de los productos agrícolas y  alimenticios en los regímenes de calidad”, en el marco del PEPAC, en Navarra",
+      "fitReasons": [
+        "Coincide con: rural.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-951829-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-24",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "rural"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bdns-951824",
+      "title": "Convocatoria 2027 de ayudas a las entidades de gestión de las figuras de calidad agroalimentaria",
+      "issuer": "DEPARTAMENTO DE DESARROLLO RURAL Y MEDIO AMBIENTE",
+      "source": "BDNS",
+      "sourceRef": "951824",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "COMUNIDAD FORAL DE NAVARRA",
+      "publishedAt": "2026-12-24",
+      "deadline": "2026-12-24",
+      "deadlineVerified": false,
+      "amount": 650000,
+      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "score": 42,
+      "state": "nueva",
+      "summary": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA · Resolución 552E/2026, de 23 de diciembre, por la que se aprueban las bases reguladoras y la convocatoria para 2027 de las Ayuda para entidades de gestión de las figuras de calidad agroalimentarias de Navarra, acogidas al régimen de minimis ",
+      "fitReasons": [
+        "Coincide con: rural.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-951824-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-24",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "rural"
       ],
       "demo": false
     },
