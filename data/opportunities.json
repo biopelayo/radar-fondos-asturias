@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-24T15:00:05.902972+00:00",
-  "checkedAt": "2026-12-25T15:00:05.391330+00:00",
+  "checkedAt": "2026-12-26T07:01:28.355512+00:00",
   "notice": "Metadatos públicos. Verifique siempre las bases y la sede electrónica antes de actuar.",
   "sources": {
     "BDNS": "official-api",
@@ -10,36 +10,38 @@
   },
   "sourceStatus": {
     "BDNS": {
-      "status": "ok",
+      "status": "error",
       "count": 994,
-      "collectedCount": 238,
-      "checkedAt": "2026-12-25T15:00:05.391330+00:00",
-      "lastSuccessAt": "2026-12-25T15:00:05.391330+00:00"
+      "collectedCount": 0,
+      "checkedAt": "2026-12-26T07:01:28.355512+00:00",
+      "lastSuccessAt": "2026-12-25T15:00:05.391330+00:00",
+      "error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf3 in position 436: invalid continuation byte"
     },
     "BOE": {
       "status": "ok",
-      "count": 920,
-      "collectedCount": 3,
-      "checkedAt": "2026-12-25T15:00:05.391330+00:00",
-      "lastSuccessAt": "2026-12-25T15:00:05.391330+00:00"
+      "count": 924,
+      "collectedCount": 4,
+      "checkedAt": "2026-12-26T07:01:28.355512+00:00",
+      "lastSuccessAt": "2026-12-26T07:01:28.355512+00:00"
     },
     "BOPA": {
       "status": "ok",
       "count": 458,
       "collectedCount": 3,
-      "checkedAt": "2026-12-25T15:00:05.391330+00:00",
-      "lastSuccessAt": "2026-12-25T15:00:05.391330+00:00"
+      "checkedAt": "2026-12-26T07:01:28.355512+00:00",
+      "lastSuccessAt": "2026-12-26T07:01:28.355512+00:00"
     },
     "UE": {
       "status": "error",
       "count": 73,
       "collectedCount": 0,
-      "checkedAt": "2026-12-25T15:00:05.391330+00:00",
+      "checkedAt": "2026-12-26T07:01:28.355512+00:00",
       "lastSuccessAt": "2026-12-24T15:00:05.902972+00:00",
       "error": "TimeoutError: The read operation timed out"
     }
   },
   "errors": [
+    "BDNS: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf3 in position 436: invalid continuation byte",
     "UE: TimeoutError: The read operation timed out"
   ],
   "opportunities": [
@@ -14450,11 +14452,11 @@
       "issuer": "Principado de Asturias",
       "source": "BOPA",
       "sourceRef": "2026-10400",
-      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10400&p_r_p_dispositionReference=2026-10400&p_r_p_dispositionDate=25%2F12%2F2026",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10400&p_r_p_dispositionReference=2026-10400&p_r_p_dispositionDate=26%2F12%2F2026",
       "kind": "subvención",
       "territory": "Asturias",
-      "publishedAt": "2026-12-25",
-      "deadline": "2026-12-25",
+      "publishedAt": "2026-12-26",
+      "deadline": "2026-12-26",
       "deadlineVerified": false,
       "amount": 0,
       "aidIntensity": "Cuantía y condiciones por verificar",
@@ -14493,9 +14495,9 @@
           "id": "BOPA-2026-10400-official",
           "source": "BOPA",
           "label": "Publicación oficial",
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "verified": true,
-          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10400&p_r_p_dispositionReference=2026-10400&p_r_p_dispositionDate=25%2F12%2F2026"
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10400&p_r_p_dispositionReference=2026-10400&p_r_p_dispositionDate=26%2F12%2F2026"
         }
       ],
       "tags": [
@@ -14510,11 +14512,11 @@
       "issuer": "Principado de Asturias",
       "source": "BOPA",
       "sourceRef": "2026-10405",
-      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10405&p_r_p_dispositionReference=2026-10405&p_r_p_dispositionDate=25%2F12%2F2026",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10405&p_r_p_dispositionReference=2026-10405&p_r_p_dispositionDate=26%2F12%2F2026",
       "kind": "premio",
       "territory": "Asturias",
-      "publishedAt": "2026-12-25",
-      "deadline": "2026-12-25",
+      "publishedAt": "2026-12-26",
+      "deadline": "2026-12-26",
       "deadlineVerified": false,
       "amount": 0,
       "aidIntensity": "Cuantía y condiciones por verificar",
@@ -14553,9 +14555,9 @@
           "id": "BOPA-2026-10405-official",
           "source": "BOPA",
           "label": "Publicación oficial",
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "verified": true,
-          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10405&p_r_p_dispositionReference=2026-10405&p_r_p_dispositionDate=25%2F12%2F2026"
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10405&p_r_p_dispositionReference=2026-10405&p_r_p_dispositionDate=26%2F12%2F2026"
         }
       ],
       "tags": [
@@ -31161,6 +31163,124 @@
       "demo": false
     },
     {
+      "id": "boe-boe-a-2026-27250",
+      "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Carreño (Asturias), referente a la convocatoria para proveer una plaza.",
+      "issuer": "Personal funcionario y laboral",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-27250",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27250",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-26",
+      "deadline": "2026-12-26",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 62,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-27250-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-26",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27250"
+        }
+      ],
+      "tags": [
+        "Asturias"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bopa-2026-10586",
+      "title": "Resolución de 17 de diciembre de 2026, del Servicio Público de Empleo del Principado de Asturias, por la que se dispone el gasto y conceden subvenciones a entidades promotoras para la ejecución de proyectos innovadores de inclusión sociolaboral en el ámbito territorial del Principado de Asturias en el ejercicio 2026-2027, al haberse liberado crédito suficiente a consecuencia de la renuncia de una de las entidades beneficiarias.",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10586",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10586&p_r_p_dispositionReference=2026-10586&p_r_p_dispositionDate=26%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-26",
+      "deadline": "2026-12-26",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 62,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10586-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-26",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10586&p_r_p_dispositionReference=2026-10586&p_r_p_dispositionDate=26%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias"
+      ],
+      "demo": false
+    },
+    {
       "id": "boe-boe-a-2026-27169",
       "title": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Llanera (Asturias), referente a la convocatoria para proveer una plaza.",
       "issuer": "Personal funcionario y laboral",
@@ -31271,65 +31391,6 @@
           "date": "2026-12-25",
           "verified": true,
           "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27171"
-        }
-      ],
-      "tags": [
-        "Asturias"
-      ],
-      "demo": false
-    },
-    {
-      "id": "bopa-2026-10586",
-      "title": "Resolución de 17 de diciembre de 2026, del Servicio Público de Empleo del Principado de Asturias, por la que se dispone el gasto y conceden subvenciones a entidades promotoras para la ejecución de proyectos innovadores de inclusión sociolaboral en el ámbito territorial del Principado de Asturias en el ejercicio 2026-2027, al haberse liberado crédito suficiente a consecuencia de la renuncia de una de las entidades beneficiarias.",
-      "issuer": "Principado de Asturias",
-      "source": "BOPA",
-      "sourceRef": "2026-10586",
-      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10586&p_r_p_dispositionReference=2026-10586&p_r_p_dispositionDate=25%2F12%2F2026",
-      "kind": "subvención",
-      "territory": "Asturias",
-      "publishedAt": "2026-12-25",
-      "deadline": "2026-12-25",
-      "deadlineVerified": false,
-      "amount": 0,
-      "aidIntensity": "Cuantía y condiciones por verificar",
-      "score": 62,
-      "state": "nueva",
-      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
-      "fitReasons": [
-        "Coincide con: Asturias.",
-        "Publicación oficial localizada en BOPA."
-      ],
-      "blockers": [
-        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
-      ],
-      "requirements": [
-        {
-          "id": "BOPA-beneficiary",
-          "label": "Confirmar beneficiario y actividad elegible",
-          "state": "pendiente",
-          "evidence": "Revisar bases oficiales"
-        },
-        {
-          "id": "BOPA-tax",
-          "label": "Estar al corriente con Hacienda y Seguridad Social",
-          "state": "desconocido",
-          "evidence": "Verificar antes de solicitar"
-        },
-        {
-          "id": "BOPA-deadline",
-          "label": "Confirmar plazo y forma de presentación",
-          "state": "pendiente",
-          "evidence": "Abrir disposición"
-        }
-      ],
-      "evidence": [
-        {
-          "id": "BOPA-2026-10586-official",
-          "source": "BOPA",
-          "label": "Publicación oficial",
-          "date": "2026-12-25",
-          "verified": true,
-          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10586&p_r_p_dispositionReference=2026-10586&p_r_p_dispositionDate=25%2F12%2F2026"
         }
       ],
       "tags": [
@@ -90633,6 +90694,183 @@
       ],
       "tags": [
         "autónomos"
+      ],
+      "demo": false
+    },
+    {
+      "id": "boe-boe-a-2026-27263",
+      "title": "Resolución de 16 de diciembre de 2026, de la Universidad de Zaragoza, por la que se publica la convocatoria de proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Técnica de Patrimonio Cultural.",
+      "issuer": "Personal técnico, de gestión y de administración y servicios",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-27263",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27263",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-26",
+      "deadline": "2026-12-26",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 47,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: docencia.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-27263-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-26",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27263"
+        }
+      ],
+      "tags": [
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "boe-boe-a-2026-27264",
+      "title": "Resolución de 16 de diciembre de 2026, de la Universidad de Zaragoza, por la que se publica la convocatoria de proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Técnicos Especialistas de Laboratorio y Talleres.",
+      "issuer": "Personal técnico, de gestión y de administración y servicios",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-27264",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27264",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-26",
+      "deadline": "2026-12-26",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 47,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: docencia.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-27264-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-26",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27264"
+        }
+      ],
+      "tags": [
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "boe-boe-a-2026-27265",
+      "title": "Resolución de 16 de diciembre de 2026, de la Universidad de Zaragoza, por la que se publica la convocatoria de proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Técnicos Especialistas de Laboratorio y Talleres.",
+      "issuer": "Personal técnico, de gestión y de administración y servicios",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-27265",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27265",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-26",
+      "deadline": "2026-12-26",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 47,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: docencia.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-27265-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-26",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27265"
+        }
+      ],
+      "tags": [
+        "docencia"
       ],
       "demo": false
     },
