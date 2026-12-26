@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-24T15:00:05.902972+00:00",
-  "checkedAt": "2026-12-26T07:01:28.355512+00:00",
+  "checkedAt": "2026-12-26T15:00:04.148734+00:00",
   "notice": "Metadatos públicos. Verifique siempre las bases y la sede electrónica antes de actuar.",
   "sources": {
     "BDNS": "official-api",
@@ -10,38 +10,36 @@
   },
   "sourceStatus": {
     "BDNS": {
-      "status": "error",
-      "count": 994,
-      "collectedCount": 0,
-      "checkedAt": "2026-12-26T07:01:28.355512+00:00",
-      "lastSuccessAt": "2026-12-25T15:00:05.391330+00:00",
-      "error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf3 in position 436: invalid continuation byte"
+      "status": "ok",
+      "count": 992,
+      "collectedCount": 208,
+      "checkedAt": "2026-12-26T15:00:04.148734+00:00",
+      "lastSuccessAt": "2026-12-26T15:00:04.148734+00:00"
     },
     "BOE": {
       "status": "ok",
       "count": 924,
       "collectedCount": 4,
-      "checkedAt": "2026-12-26T07:01:28.355512+00:00",
-      "lastSuccessAt": "2026-12-26T07:01:28.355512+00:00"
+      "checkedAt": "2026-12-26T15:00:04.148734+00:00",
+      "lastSuccessAt": "2026-12-26T15:00:04.148734+00:00"
     },
     "BOPA": {
       "status": "ok",
       "count": 458,
       "collectedCount": 3,
-      "checkedAt": "2026-12-26T07:01:28.355512+00:00",
-      "lastSuccessAt": "2026-12-26T07:01:28.355512+00:00"
+      "checkedAt": "2026-12-26T15:00:04.148734+00:00",
+      "lastSuccessAt": "2026-12-26T15:00:04.148734+00:00"
     },
     "UE": {
       "status": "error",
       "count": 73,
       "collectedCount": 0,
-      "checkedAt": "2026-12-26T07:01:28.355512+00:00",
+      "checkedAt": "2026-12-26T15:00:04.148734+00:00",
       "lastSuccessAt": "2026-12-24T15:00:05.902972+00:00",
       "error": "TimeoutError: The read operation timed out"
     }
   },
   "errors": [
-    "BDNS: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf3 in position 436: invalid continuation byte",
     "UE: TimeoutError: The read operation timed out"
   ],
   "opportunities": [
@@ -85621,65 +85619,6 @@
       "demo": false
     },
     {
-      "id": "bdns-948619",
-      "title": "RESOLUCIÓN DEL DIRECTOR GENERAL DEL ICA POR LA QUE SE CONVOCA CONCESIÓN DE AYUDAS ECONÓMICAS, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DESTINADAS A LA PRODUCCIÓN DE OBRAS AUDIOVISUALES PARA CINE, TELEVISIÓN Y PLATAFORMAS DIGITALES",
-      "issuer": "INSTITUTO DE INDUSTRIAS CULTURALES Y DE LAS ARTES DE LA REGIÓN DE MURCIA ( ICA )",
-      "source": "BDNS",
-      "sourceRef": "948619",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-      "kind": "subvención",
-      "territory": "REGIÓN DE MURCIA",
-      "publishedAt": "2026-12-15",
-      "deadline": "2027-03-30",
-      "deadlineVerified": true,
-      "amount": 700000,
-      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
-      "score": 50,
-      "state": "nueva",
-      "summary": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA · Orden de 27 de mayo de 2016 de la Consejería de Cultura y Portavocía (BORM n.º 126, de 1 de junio), Modificada por Orden de 7 de octubre de 2019, de la Consejera de Educación y Cultura (BORM n.º 247, de 25 de octubre de 2019)",
-      "fitReasons": [
-        "Coincide con: por clasificar.",
-        "Publicación oficial localizada en BDNS."
-      ],
-      "blockers": [
-        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
-      ],
-      "requirements": [
-        {
-          "id": "BDNS-beneficiary",
-          "label": "Confirmar beneficiario y actividad elegible",
-          "state": "pendiente",
-          "evidence": "Revisar bases oficiales"
-        },
-        {
-          "id": "BDNS-tax",
-          "label": "Estar al corriente con Hacienda y Seguridad Social",
-          "state": "desconocido",
-          "evidence": "Verificar antes de solicitar"
-        },
-        {
-          "id": "BDNS-deadline",
-          "label": "Confirmar plazo y forma de presentación",
-          "state": "cumple",
-          "evidence": "Dato oficial extraído"
-        }
-      ],
-      "evidence": [
-        {
-          "id": "BDNS-948619-official",
-          "source": "BDNS",
-          "label": "Publicación oficial",
-          "date": "2026-12-15",
-          "verified": true,
-          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
-        }
-      ],
-      "tags": [
-        "por clasificar"
-      ],
-      "demo": false
-    },
-    {
       "id": "bdns-948323",
       "title": "Convocatoria de movilidad en el marco del programa Erasmus+ KA131 con fines de estudio durante el curso 2027/2028",
       "issuer": "UNIVERSIDAD DE LEÓN",
@@ -94783,65 +94722,6 @@
       ],
       "tags": [
         "rural"
-      ],
-      "demo": false
-    },
-    {
-      "id": "bdns-948784",
-      "title": "Real Decreto 851/2026, de 21 de octubre, por el que se regula la concesión de subvenciones directas a las comunidades autónomas que hayan declarado zonas de mercado residencial tensionado.",
-      "issuer": "DIRECCIÓN GENERAL DE VIVIENDA Y SUELO",
-      "source": "BDNS",
-      "sourceRef": "948784",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-      "kind": "subvención",
-      "territory": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
-      "publishedAt": "2026-12-15",
-      "deadline": "2026-12-15",
-      "deadlineVerified": false,
-      "amount": 180000000,
-      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
-      "score": 47,
-      "state": "nueva",
-      "summary": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA · Real Decreto 851/2026, de 21 de octubre, por el que se regula la concesión de subvenciones directas a las comunidades autónomas que hayan declarado zonas de mercado residencial tensionado.",
-      "fitReasons": [
-        "Coincide con: vivienda.",
-        "Publicación oficial localizada en BDNS."
-      ],
-      "blockers": [
-        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
-      ],
-      "requirements": [
-        {
-          "id": "BDNS-beneficiary",
-          "label": "Confirmar beneficiario y actividad elegible",
-          "state": "pendiente",
-          "evidence": "Revisar bases oficiales"
-        },
-        {
-          "id": "BDNS-tax",
-          "label": "Estar al corriente con Hacienda y Seguridad Social",
-          "state": "desconocido",
-          "evidence": "Verificar antes de solicitar"
-        },
-        {
-          "id": "BDNS-deadline",
-          "label": "Confirmar plazo y forma de presentación",
-          "state": "pendiente",
-          "evidence": "Abrir disposición"
-        }
-      ],
-      "evidence": [
-        {
-          "id": "BDNS-948784-official",
-          "source": "BDNS",
-          "label": "Publicación oficial",
-          "date": "2026-12-15",
-          "verified": true,
-          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
-        }
-      ],
-      "tags": [
-        "vivienda"
       ],
       "demo": false
     },
