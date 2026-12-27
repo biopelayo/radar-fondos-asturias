@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T15:00:05.902972+00:00",
-  "checkedAt": "2026-12-27T07:02:35.914375+00:00",
+  "generatedAt": "2026-12-27T15:13:12.292053+00:00",
+  "checkedAt": "2026-12-27T15:13:12.292053+00:00",
   "notice": "Metadatos públicos. Verifique siempre las bases y la sede electrónica antes de actuar.",
   "sources": {
     "BDNS": "official-api",
@@ -11,37 +11,34 @@
   "sourceStatus": {
     "BDNS": {
       "status": "ok",
-      "count": 989,
-      "collectedCount": 186,
-      "checkedAt": "2026-12-27T07:02:35.914375+00:00",
-      "lastSuccessAt": "2026-12-27T07:02:35.914375+00:00"
+      "count": 990,
+      "collectedCount": 187,
+      "checkedAt": "2026-12-27T15:13:12.292053+00:00",
+      "lastSuccessAt": "2026-12-27T15:13:12.292053+00:00"
     },
     "BOE": {
       "status": "ok",
       "count": 924,
       "collectedCount": 0,
-      "checkedAt": "2026-12-27T07:02:35.914375+00:00",
-      "lastSuccessAt": "2026-12-27T07:02:35.914375+00:00"
+      "checkedAt": "2026-12-27T15:13:12.292053+00:00",
+      "lastSuccessAt": "2026-12-27T15:13:12.292053+00:00"
     },
     "BOPA": {
       "status": "ok",
       "count": 458,
       "collectedCount": 3,
-      "checkedAt": "2026-12-27T07:02:35.914375+00:00",
-      "lastSuccessAt": "2026-12-27T07:02:35.914375+00:00"
+      "checkedAt": "2026-12-27T15:13:12.292053+00:00",
+      "lastSuccessAt": "2026-12-27T15:13:12.292053+00:00"
     },
     "UE": {
-      "status": "error",
+      "status": "ok",
       "count": 73,
-      "collectedCount": 0,
-      "checkedAt": "2026-12-27T07:02:35.914375+00:00",
-      "lastSuccessAt": "2026-12-24T15:00:05.902972+00:00",
-      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+      "collectedCount": 73,
+      "checkedAt": "2026-12-27T15:13:12.292053+00:00",
+      "lastSuccessAt": "2026-12-27T15:13:12.292053+00:00"
     }
   },
-  "errors": [
-    "UE: HTTPError: HTTP Error 504: Gateway Timeout"
-  ],
+  "errors": [],
   "opportunities": [
     {
       "id": "bopa-2026-10275",
@@ -47742,65 +47739,6 @@
       "demo": false
     },
     {
-      "id": "bdns-949505",
-      "title": "Resolución de 16/12/2026 por la que se aprueba la convocatoria pública de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. REG (UE) 2023/2832                  \n",
-      "issuer": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
-      "source": "BDNS",
-      "sourceRef": "949505",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-      "kind": "subvención",
-      "territory": "CASTILLA-LA MANCHA",
-      "publishedAt": "2026-12-17",
-      "deadline": "2026-12-17",
-      "deadlineVerified": false,
-      "amount": 95447,
-      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
-      "score": 56,
-      "state": "nueva",
-      "summary": "GRAN EMPRESA, PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA · Orden 130/2024, de 1 de agosto, de la Consejería de Economía, Empresas y Empleo, por la que se establecen las bases reguladoras de la concesión de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa",
-      "fitReasons": [
-        "Coincide con: docencia.",
-        "Publicación oficial localizada en BDNS."
-      ],
-      "blockers": [
-        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
-      ],
-      "requirements": [
-        {
-          "id": "BDNS-beneficiary",
-          "label": "Confirmar beneficiario y actividad elegible",
-          "state": "pendiente",
-          "evidence": "Revisar bases oficiales"
-        },
-        {
-          "id": "BDNS-tax",
-          "label": "Estar al corriente con Hacienda y Seguridad Social",
-          "state": "desconocido",
-          "evidence": "Verificar antes de solicitar"
-        },
-        {
-          "id": "BDNS-deadline",
-          "label": "Confirmar plazo y forma de presentación",
-          "state": "pendiente",
-          "evidence": "Abrir disposición"
-        }
-      ],
-      "evidence": [
-        {
-          "id": "BDNS-949505-official",
-          "source": "BDNS",
-          "label": "Publicación oficial",
-          "date": "2026-12-17",
-          "verified": true,
-          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
-        }
-      ],
-      "tags": [
-        "docencia"
-      ],
-      "demo": false
-    },
-    {
       "id": "bdns-949380",
       "title": "Resolución de 16/12/2026 por la que se aprueba la convocatoria pública de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. REG (UE) 1408/2013",
       "issuer": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
@@ -68017,6 +67955,65 @@
       "evidence": [
         {
           "id": "BDNS-949537-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-17",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bdns-949505",
+      "title": "Resolución de 16/12/2026 por la que se aprueba la convocatoria pública de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. REG (UE) 2023/2832                  \n",
+      "issuer": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+      "source": "BDNS",
+      "sourceRef": "949505",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "CASTILLA-LA MANCHA",
+      "publishedAt": "2026-12-17",
+      "deadline": "2026-12-17",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 52,
+      "state": "nueva",
+      "summary": "Señal detectada en una fuente oficial. Deben revisarse las bases antes de decidir o preparar una solicitud.",
+      "fitReasons": [
+        "Coincide con: docencia.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-949505-official",
           "source": "BDNS",
           "label": "Publicación oficial",
           "date": "2026-12-17",
@@ -93531,6 +93528,65 @@
       ],
       "tags": [
         "rural"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bdns-949330",
+      "title": "CONVOCATORIA SUBVENCIÓN A FEMEVAL DESTINADA A LA ASISTENCIA A FERIA MADRID JOYA 2026 Y OTRAS ACCIONES DE FORMACIÓN, DIFUSIÓN Y PROMOCIÓN",
+      "issuer": "DIPUTACIÓN PROVINCIAL DE VALENCIA",
+      "source": "BDNS",
+      "sourceRef": "949330",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "DIPUTACIÓN PROV. DE VALENCIA",
+      "publishedAt": "2026-12-17",
+      "deadline": "2026-12-17",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 47,
+      "state": "nueva",
+      "summary": "Señal detectada en una fuente oficial. Deben revisarse las bases antes de decidir o preparar una solicitud.",
+      "fitReasons": [
+        "Coincide con: docencia.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-949330-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-17",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "docencia"
       ],
       "demo": false
     },
