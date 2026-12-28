@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T15:00:05.902972+00:00",
-  "checkedAt": "2026-12-27T07:02:35.914375+00:00",
+  "generatedAt": "2026-12-28T07:00:05.967712+00:00",
+  "checkedAt": "2026-12-28T07:00:05.967712+00:00",
   "notice": "Metadatos públicos. Verifique siempre las bases y la sede electrónica antes de actuar.",
   "sources": {
     "BDNS": "official-api",
@@ -11,38 +11,96 @@
   "sourceStatus": {
     "BDNS": {
       "status": "ok",
-      "count": 989,
-      "collectedCount": 186,
-      "checkedAt": "2026-12-27T07:02:35.914375+00:00",
-      "lastSuccessAt": "2026-12-27T07:02:35.914375+00:00"
+      "count": 987,
+      "collectedCount": 148,
+      "checkedAt": "2026-12-28T07:00:05.967712+00:00",
+      "lastSuccessAt": "2026-12-28T07:00:05.967712+00:00"
     },
     "BOE": {
       "status": "ok",
-      "count": 924,
-      "collectedCount": 0,
-      "checkedAt": "2026-12-27T07:02:35.914375+00:00",
-      "lastSuccessAt": "2026-12-27T07:02:35.914375+00:00"
+      "count": 931,
+      "collectedCount": 7,
+      "checkedAt": "2026-12-28T07:00:05.967712+00:00",
+      "lastSuccessAt": "2026-12-28T07:00:05.967712+00:00"
     },
     "BOPA": {
       "status": "ok",
-      "count": 458,
-      "collectedCount": 3,
-      "checkedAt": "2026-12-27T07:02:35.914375+00:00",
-      "lastSuccessAt": "2026-12-27T07:02:35.914375+00:00"
+      "count": 471,
+      "collectedCount": 13,
+      "checkedAt": "2026-12-28T07:00:05.967712+00:00",
+      "lastSuccessAt": "2026-12-28T07:00:05.967712+00:00"
     },
     "UE": {
-      "status": "error",
+      "status": "ok",
       "count": 73,
-      "collectedCount": 0,
-      "checkedAt": "2026-12-27T07:02:35.914375+00:00",
-      "lastSuccessAt": "2026-12-24T15:00:05.902972+00:00",
-      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+      "collectedCount": 73,
+      "checkedAt": "2026-12-28T07:00:05.967712+00:00",
+      "lastSuccessAt": "2026-12-28T07:00:05.967712+00:00"
     }
   },
-  "errors": [
-    "UE: HTTPError: HTTP Error 504: Gateway Timeout"
-  ],
+  "errors": [],
   "opportunities": [
+    {
+      "id": "bopa-2026-10675",
+      "title": "Resolución de 21 de diciembre de 2026, de la Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo, de rectificación de error de la Resolución de 18 de noviembre de 2026, de la Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo, por la que se conceden subvenciones en régimen de concurrencia competitiva para el apoyo a la digitalización de pymes y asociaciones del sector turístico en el año 2026. Línea 2: Asociaciones.",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10675",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10675&p_r_p_dispositionReference=2026-10675&p_r_p_dispositionDate=28%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 90,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias, turismo, rural.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10675-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10675&p_r_p_dispositionReference=2026-10675&p_r_p_dispositionDate=28%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias",
+        "turismo",
+        "rural"
+      ],
+      "demo": false
+    },
     {
       "id": "bopa-2026-10275",
       "title": "Resolución de 4 de diciembre de 2026, de la Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo, de rectificación de error de la Resolución de 18 de noviembre de 2026, de la Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo, por la que se conceden subvenciones en régimen de concurrencia competitiva para el apoyo a la digitalización de pymes y asociaciones del sector turístico en el año 2026. Línea 2: Asociaciones.",
@@ -537,6 +595,131 @@
       "tags": [
         "Asturias",
         "turismo",
+        "rural"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bopa-2026-10656",
+      "title": "Resolución de 18 de diciembre de 2026, de la Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo, por la que se ordena la publicación del Convenio de colaboración entre la Administración del Principado de Asturias, a través de la Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo, y el Ayuntamiento de Piloña para el desarrollo del proyecto “Parque Intergeneracional del Piloña”, financiado con cargo al Fondo de Cohesión y Transformación Territorial (FCT).",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10656",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10656&p_r_p_dispositionReference=2026-10656&p_r_p_dispositionDate=28%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 85,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias, turismo, docencia, rural.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10656-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10656&p_r_p_dispositionReference=2026-10656&p_r_p_dispositionDate=28%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias",
+        "turismo",
+        "docencia",
+        "rural"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bopa-2026-10642",
+      "title": "Resolución de 18 de diciembre de 2026, de la Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo, por la que se ordena la publicación del Convenio de colaboración entre la Administración del Principado de Asturias, a través de la Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo, y el Ayuntamiento de Sobrescobio para el desarrollo del proyecto “Gimnasio intergeneracional de Sobrescobio”, financiado con cargo al Fondo de Cohesión y Transformación Territorial (FCT).",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10642",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10642&p_r_p_dispositionReference=2026-10642&p_r_p_dispositionDate=28%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 85,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias, turismo, ciencia y salud, docencia, rural.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10642-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10642&p_r_p_dispositionReference=2026-10642&p_r_p_dispositionDate=28%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias",
+        "turismo",
+        "ciencia y salud",
+        "docencia",
         "rural"
       ],
       "demo": false
@@ -7559,6 +7742,67 @@
       "demo": false
     },
     {
+      "id": "bopa-2026-10467",
+      "title": "Resolución de 15 de diciembre de 2026, de la Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo, por la que se resuelve el octavo grupo de solicitudes presentadas a la convocatoria pública de ayudas económicas directas a personas emigrantes asturianas retornadas para el ejercicio 2026, se dispone el gasto y se reconoce la obligación.",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10467",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10467&p_r_p_dispositionReference=2026-10467&p_r_p_dispositionDate=28%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 80,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias, turismo, rural.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10467-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10467&p_r_p_dispositionReference=2026-10467&p_r_p_dispositionDate=28%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias",
+        "turismo",
+        "rural"
+      ],
+      "demo": false
+    },
+    {
       "id": "bopa-2026-10482",
       "title": "Resolución de 16 de diciembre de 2026, de la Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo, por la que se amplía el crédito destinado a la convocatoria de ayudas para el fomento de la natalidad y la adopción en el Principado de Asturias para el ejercicio 2026.",
       "issuer": "Principado de Asturias",
@@ -10045,6 +10289,127 @@
       ],
       "tags": [
         "autónomos"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bopa-2026-10353",
+      "title": "Resolución de 11 de diciembre de 2026, de la Dirección Gerencia del Servicio de Salud del Principado de Asturias, por la que se resuelve la convocatoria para la cobertura temporal de una plaza de Técnico/a Titulado/a Superior en la Subdirección de Sistemas de Información e Infraestructuras Tecnológicas del Servicio de Salud del Principado de Asturias.",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10353",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10353&p_r_p_dispositionReference=2026-10353&p_r_p_dispositionDate=28%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 72,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias, ciencia y salud, docencia.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10353-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10353&p_r_p_dispositionReference=2026-10353&p_r_p_dispositionDate=28%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias",
+        "ciencia y salud",
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bopa-2026-10532",
+      "title": "Resolución de 16 de diciembre de 2026, de la Consejería de Ciencia, Industria y Empleo, por la que se resuelve la convocatoria pública de subvenciones a empresas y talleres artesanos del Principado de Asturias para inversiones en talleres de artesanía artística y creativa.",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10532",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10532&p_r_p_dispositionReference=2026-10532&p_r_p_dispositionDate=28%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 72,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias, ciencia y salud.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10532-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10532&p_r_p_dispositionReference=2026-10532&p_r_p_dispositionDate=28%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias",
+        "ciencia y salud"
       ],
       "demo": false
     },
@@ -14441,6 +14806,366 @@
       "tags": [
         "autónomos",
         "vivienda"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bopa-2026-10399",
+      "title": "Resolución de 11 de diciembre de 2026, de la Gerencia del Área Sanitaria II Centro-Suroccidente del Servicio de Salud del Principado de Asturias, por la que se efectúa convocatoria pública para la cobertura del puesto de Coordinador/a de Área de Continuidad de Cuidados zona territorial de Oviedo.",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10399",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10399&p_r_p_dispositionReference=2026-10399&p_r_p_dispositionDate=28%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 67,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias, ciencia y salud.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10399-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10399&p_r_p_dispositionReference=2026-10399&p_r_p_dispositionDate=28%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias",
+        "ciencia y salud"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bopa-2026-10545",
+      "title": "Anuncio. Acuerdo de la Comisión Delegada del Consorcio de Aguas por el que se aprueban las bases y la convocatoria del proceso selectivo por turno libre, mediante concurso-oposición, de 1 plaza del Servicio de Sistemas de Información e Infraestructuras (Técnico/a Medio Ingeniero Industrial, especialidad electricidad) incluida en la Oferta de Empleo Público de 2024.",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10545",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10545&p_r_p_dispositionReference=2026-10545&p_r_p_dispositionDate=28%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 67,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias, docencia.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10545-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10545&p_r_p_dispositionReference=2026-10545&p_r_p_dispositionDate=28%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias",
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bopa-2026-10485",
+      "title": "Resolución de 11 de diciembre de 2026, del Servicio Público de Empleo del Principado de Asturias, por la que se conceden becas y ayudas al alumnado desempleado partícipe en acciones de formación para el empleo financiadas por el Servicio Público de Empleo del Principado de Asturias (diciembre).",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10485",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10485&p_r_p_dispositionReference=2026-10485&p_r_p_dispositionDate=28%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 67,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias, docencia.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10485-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10485&p_r_p_dispositionReference=2026-10485&p_r_p_dispositionDate=28%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias",
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bopa-2026-10454",
+      "title": "Resolución de 14 de diciembre de 2026, de la Consejería de Movilidad, Medio Ambiente y Gestión de Emergencias, por la que se revoca parcialmente la cuantía concedida por la Resolución de 18 de diciembre de 2025, de la Consejería de Movilidad, Medio Ambiente y Gestión de Emergencias, por la que se concedieron subvenciones para la digitalización de los servicios de transporte de pasajeros y mercancías del Principado de Asturias (Fondos MRR).",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10454",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10454&p_r_p_dispositionReference=2026-10454&p_r_p_dispositionDate=28%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 67,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10454-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10454&p_r_p_dispositionReference=2026-10454&p_r_p_dispositionDate=28%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bopa-2026-10519",
+      "title": "Resolución de 27 de noviembre de 2026, de la Consejería de Medio Rural y Política Agraria, por la que se concede Ayuda asociada para la producción sostenible de leche de vaca, campaña 2026.",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10519",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10519&p_r_p_dispositionReference=2026-10519&p_r_p_dispositionDate=28%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 67,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias, rural.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10519-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10519&p_r_p_dispositionReference=2026-10519&p_r_p_dispositionDate=28%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias",
+        "rural"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bopa-2026-10520",
+      "title": "Resolución de 14 de diciembre de 2026, de la Consejería de Medio Rural y Política Agraria, por la que se concede Ecorrégimen agricultura de carbono y agroecología: Pastoreo extensivo, siega y biodiversidad en las superficies de pastos húmedos y pastos mediterráneos, práctica de pastoreo extensivo, campaña 2026.",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10520",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10520&p_r_p_dispositionReference=2026-10520&p_r_p_dispositionDate=28%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 67,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias, ciencia y salud, rural.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10520-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10520&p_r_p_dispositionReference=2026-10520&p_r_p_dispositionDate=28%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias",
+        "ciencia y salud",
+        "rural"
       ],
       "demo": false
     },
@@ -31161,6 +31886,65 @@
       "demo": false
     },
     {
+      "id": "bopa-2026-10497",
+      "title": "Resolución de 12 de diciembre de 2026, de la Consejería de Educación, por la que se conceden y deniegan subvenciones con destino al perfeccionamiento formativo de titulados y tituladas de enseñanzas artísticas superiores del Principado de Asturias para 2026.",
+      "issuer": "Principado de Asturias",
+      "source": "BOPA",
+      "sourceRef": "2026-10497",
+      "sourceUrl": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10497&p_r_p_dispositionReference=2026-10497&p_r_p_dispositionDate=28%2F12%2F2026",
+      "kind": "subvención",
+      "territory": "Asturias",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 62,
+      "state": "nueva",
+      "summary": "Disposición detectada en el último sumario del BOPA. Plazo, beneficiarios y cuantía deben verificarse en el texto oficial.",
+      "fitReasons": [
+        "Coincide con: Asturias.",
+        "Publicación oficial localizada en BOPA."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOPA-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOPA-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOPA-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOPA-2026-10497-official",
+          "source": "BOPA",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://miprincipado.asturias.es/bopa/disposiciones?p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_r_p_dispositionText=2026-10497&p_r_p_dispositionReference=2026-10497&p_r_p_dispositionDate=28%2F12%2F2026"
+        }
+      ],
+      "tags": [
+        "Asturias"
+      ],
+      "demo": false
+    },
+    {
       "id": "bopa-2026-10586",
       "title": "Resolución de 17 de diciembre de 2026, del Servicio Público de Empleo del Principado de Asturias, por la que se dispone el gasto y conceden subvenciones a entidades promotoras para la ejecución de proyectos innovadores de inclusión sociolaboral en el ámbito territorial del Principado de Asturias en el ejercicio 2026-2027, al haberse liberado crédito suficiente a consecuencia de la renuncia de una de las entidades beneficiarias.",
       "issuer": "Principado de Asturias",
@@ -39885,65 +40669,6 @@
       "demo": false
     },
     {
-      "id": "bdns-949593",
-      "title": "BASES PARA LA CONCESIÓN DE AYUDAS DESTINADAS AL ACCESO A LA VIVIENDA HABITUAL Y PERMANENTE EN RÉGIMEN DE ALQUILER DE LAS UNIDADES CONVIVENCIALES, EJERCICIO 2026.",
-      "issuer": "AYUNTAMIENTO DE ALMUSSAFES",
-      "source": "BDNS",
-      "sourceRef": "949593",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-      "kind": "subvención",
-      "territory": "ALMUSSAFES",
-      "publishedAt": "2026-12-17",
-      "deadline": "2026-12-31",
-      "deadlineVerified": true,
-      "amount": 120000,
-      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
-      "score": 59,
-      "state": "nueva",
-      "summary": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA · BASES PARA LA CONCESIÓN DE AYUDAS DESTINADAS AL ACCESO A LA VIVIENDA HABITUAL Y PERMANENTE EN RÉGIMEN DE ALQUILER DE LAS UNIDADES CONVIVENCIALES, EJERCICIO 2026.",
-      "fitReasons": [
-        "Coincide con: vivienda.",
-        "Publicación oficial localizada en BDNS."
-      ],
-      "blockers": [
-        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
-      ],
-      "requirements": [
-        {
-          "id": "BDNS-beneficiary",
-          "label": "Confirmar beneficiario y actividad elegible",
-          "state": "pendiente",
-          "evidence": "Revisar bases oficiales"
-        },
-        {
-          "id": "BDNS-tax",
-          "label": "Estar al corriente con Hacienda y Seguridad Social",
-          "state": "desconocido",
-          "evidence": "Verificar antes de solicitar"
-        },
-        {
-          "id": "BDNS-deadline",
-          "label": "Confirmar plazo y forma de presentación",
-          "state": "cumple",
-          "evidence": "Dato oficial extraído"
-        }
-      ],
-      "evidence": [
-        {
-          "id": "BDNS-949593-official",
-          "source": "BDNS",
-          "label": "Publicación oficial",
-          "date": "2026-12-17",
-          "verified": true,
-          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
-        }
-      ],
-      "tags": [
-        "vivienda"
-      ],
-      "demo": false
-    },
-    {
       "id": "bdns-949245",
       "title": "Convocatoria, con carácter anticipado, de ayudas de movilidad europea de formación (STT) para el Personal Técnico de Gestión de Administración y Servicios (PTGAS), en el marco del Programa Erasmus+ para el año 2027.",
       "issuer": "UNIVERSIDAD DE LA LAGUNA",
@@ -47742,65 +48467,6 @@
       "demo": false
     },
     {
-      "id": "bdns-949505",
-      "title": "Resolución de 16/12/2026 por la que se aprueba la convocatoria pública de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. REG (UE) 2023/2832                  \n",
-      "issuer": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
-      "source": "BDNS",
-      "sourceRef": "949505",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-      "kind": "subvención",
-      "territory": "CASTILLA-LA MANCHA",
-      "publishedAt": "2026-12-17",
-      "deadline": "2026-12-17",
-      "deadlineVerified": false,
-      "amount": 95447,
-      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
-      "score": 56,
-      "state": "nueva",
-      "summary": "GRAN EMPRESA, PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA · Orden 130/2024, de 1 de agosto, de la Consejería de Economía, Empresas y Empleo, por la que se establecen las bases reguladoras de la concesión de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa",
-      "fitReasons": [
-        "Coincide con: docencia.",
-        "Publicación oficial localizada en BDNS."
-      ],
-      "blockers": [
-        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
-      ],
-      "requirements": [
-        {
-          "id": "BDNS-beneficiary",
-          "label": "Confirmar beneficiario y actividad elegible",
-          "state": "pendiente",
-          "evidence": "Revisar bases oficiales"
-        },
-        {
-          "id": "BDNS-tax",
-          "label": "Estar al corriente con Hacienda y Seguridad Social",
-          "state": "desconocido",
-          "evidence": "Verificar antes de solicitar"
-        },
-        {
-          "id": "BDNS-deadline",
-          "label": "Confirmar plazo y forma de presentación",
-          "state": "pendiente",
-          "evidence": "Abrir disposición"
-        }
-      ],
-      "evidence": [
-        {
-          "id": "BDNS-949505-official",
-          "source": "BDNS",
-          "label": "Publicación oficial",
-          "date": "2026-12-17",
-          "verified": true,
-          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
-        }
-      ],
-      "tags": [
-        "docencia"
-      ],
-      "demo": false
-    },
-    {
       "id": "bdns-949380",
       "title": "Resolución de 16/12/2026 por la que se aprueba la convocatoria pública de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. REG (UE) 1408/2013",
       "issuer": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
@@ -50883,65 +51549,6 @@
       ],
       "tags": [
         "vivienda"
-      ],
-      "demo": false
-    },
-    {
-      "id": "bdns-949315",
-      "title": "Resolución 16/12/2026 por la que se aprueba la convocatoria pública 2027 de concesión de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. No ayuda de estado.",
-      "issuer": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
-      "source": "BDNS",
-      "sourceRef": "949315",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
-      "kind": "subvención",
-      "territory": "CASTILLA-LA MANCHA",
-      "publishedAt": "2026-12-17",
-      "deadline": "2027-10-31",
-      "deadlineVerified": true,
-      "amount": 4155201,
-      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
-      "score": 55,
-      "state": "nueva",
-      "summary": "GRAN EMPRESA, PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA, PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA, PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA · Orden 130/2024, de 1 de agosto, de la Consejería de Economía, Empresas y Empleo, por la que se establecen las bases reguladoras de concesión de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa",
-      "fitReasons": [
-        "Coincide con: docencia.",
-        "Publicación oficial localizada en BDNS."
-      ],
-      "blockers": [
-        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
-      ],
-      "requirements": [
-        {
-          "id": "BDNS-beneficiary",
-          "label": "Confirmar beneficiario y actividad elegible",
-          "state": "pendiente",
-          "evidence": "Revisar bases oficiales"
-        },
-        {
-          "id": "BDNS-tax",
-          "label": "Estar al corriente con Hacienda y Seguridad Social",
-          "state": "desconocido",
-          "evidence": "Verificar antes de solicitar"
-        },
-        {
-          "id": "BDNS-deadline",
-          "label": "Confirmar plazo y forma de presentación",
-          "state": "cumple",
-          "evidence": "Dato oficial extraído"
-        }
-      ],
-      "evidence": [
-        {
-          "id": "BDNS-949315-official",
-          "source": "BDNS",
-          "label": "Publicación oficial",
-          "date": "2026-12-17",
-          "verified": true,
-          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
-        }
-      ],
-      "tags": [
-        "docencia"
       ],
       "demo": false
     },
@@ -68017,6 +68624,65 @@
       "evidence": [
         {
           "id": "BDNS-949537-official",
+          "source": "BDNS",
+          "label": "Publicación oficial",
+          "date": "2026-12-17",
+          "verified": true,
+          "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
+        }
+      ],
+      "tags": [
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "bdns-949505",
+      "title": "Resolución de 16/12/2026 por la que se aprueba la convocatoria pública de subvenciones para la realización de proyectos de formación profesional y empleo en el seno de la empresa, Línea 5 Sectorial. REG (UE) 2023/2832                  \n",
+      "issuer": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
+      "source": "BDNS",
+      "sourceRef": "949505",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
+      "kind": "subvención",
+      "territory": "CASTILLA-LA MANCHA",
+      "publishedAt": "2026-12-17",
+      "deadline": "2026-12-17",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 52,
+      "state": "nueva",
+      "summary": "Señal detectada en una fuente oficial. Deben revisarse las bases antes de decidir o preparar una solicitud.",
+      "fitReasons": [
+        "Coincide con: docencia.",
+        "Publicación oficial localizada en BDNS."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BDNS-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BDNS-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BDNS-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BDNS-949505-official",
           "source": "BDNS",
           "label": "Publicación oficial",
           "date": "2026-12-17",
@@ -90519,6 +91185,244 @@
       "demo": false
     },
     {
+      "id": "boe-boe-a-2026-27387",
+      "title": "Resolución de 21 de diciembre de 2026, de la Universidad de La Rioja, por la que se publica la convocatoria de proceso selectivo para ingreso en la Escala Auxiliar de Administración.",
+      "issuer": "Personal técnico, de gestión y de administración y servicios",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-27387",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27387",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 47,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: docencia.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-27387-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27387"
+        }
+      ],
+      "tags": [
+        "docencia"
+      ],
+      "demo": false
+    },
+    {
+      "id": "boe-boe-b-2026-42739",
+      "title": "Anuncio de licitación de: Gerencia de Informática de la Seguridad Social. Objeto: Servicio de mantenimiento de equipamiento de almacenamiento de la marca Huawei. Expediente: 2026/7027.",
+      "issuer": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+      "source": "BOE",
+      "sourceRef": "BOE-B-2026-42739",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42739",
+      "kind": "licitación",
+      "territory": "España",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 47,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: IA y datos.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-B-2026-42739-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42739"
+        }
+      ],
+      "tags": [
+        "IA y datos"
+      ],
+      "demo": false
+    },
+    {
+      "id": "boe-boe-b-2026-42755",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de la tramitación de inscripción de la concesión de aguas públicas de la convocatoria de concesión de la reserva de 6,188 hm3 del embalse de Siles, con toma en el río Guadalimar, con destino a uso riego en los términos municipales de Benatae, Siles y Torres de Albánchez (Jaén). Expediente 4072/2021.",
+      "issuer": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "source": "BOE",
+      "sourceRef": "BOE-B-2026-42755",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42755",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 47,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: docencia, rural.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-B-2026-42755-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42755"
+        }
+      ],
+      "tags": [
+        "docencia",
+        "rural"
+      ],
+      "demo": false
+    },
+    {
+      "id": "boe-boe-b-2026-42762",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de la tramitación de inscripción de la concesión de aguas públicas de la convocatoria de concesión de la reserva de 6,188 hm3 del embalse de Siles, con toma en el Río Guadalimar, con destino a uso riego en el término municipal de Puente de Génave (Jaén). Expediente 4080/2021.",
+      "issuer": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+      "source": "BOE",
+      "sourceRef": "BOE-B-2026-42762",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42762",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 47,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: docencia, rural.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-B-2026-42762-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42762"
+        }
+      ],
+      "tags": [
+        "docencia",
+        "rural"
+      ],
+      "demo": false
+    },
+    {
       "id": "boe-boe-a-2026-27263",
       "title": "Resolución de 16 de diciembre de 2026, de la Universidad de Zaragoza, por la que se publica la convocatoria de proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Técnica de Patrimonio Cultural.",
       "issuer": "Personal técnico, de gestión y de administración y servicios",
@@ -93476,24 +94380,24 @@
       "demo": false
     },
     {
-      "id": "bdns-949440",
-      "title": "Orden 14 de diciembre de 2026 para la concesión de subvenciones a las inversiones forestales no productivas con destino a la prevención de incendios y a la gestión forestal sostenible cofinanciadas por el Fondo Europeo Agrícola de Desarrollo Rural (FEA",
-      "issuer": "CONSEJERÍA DE SOSTENIBILIDAD Y MEDIO AMBIENTE",
+      "id": "bdns-949330",
+      "title": "CONVOCATORIA SUBVENCIÓN A FEMEVAL DESTINADA A LA ASISTENCIA A FERIA MADRID JOYA 2026 Y OTRAS ACCIONES DE FORMACIÓN, DIFUSIÓN Y PROMOCIÓN",
+      "issuer": "DIPUTACIÓN PROVINCIAL DE VALENCIA",
       "source": "BDNS",
-      "sourceRef": "949440",
+      "sourceRef": "949330",
       "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias",
       "kind": "subvención",
-      "territory": "ANDALUCÍA",
+      "territory": "DIPUTACIÓN PROV. DE VALENCIA",
       "publishedAt": "2026-12-17",
       "deadline": "2026-12-17",
       "deadlineVerified": false,
-      "amount": 40057892,
-      "aidIntensity": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN ",
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
       "score": 47,
       "state": "nueva",
-      "summary": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA · Orden de 5 de diciembre de 2025 por la que se añprueban las bses reguladoras para la concesión de subvenciones a las inversiones forestales no productivas con destino a la prevención de incendios y a la gestión forestal sostenible cofinanciadas por el Fo",
+      "summary": "Señal detectada en una fuente oficial. Deben revisarse las bases antes de decidir o preparar una solicitud.",
       "fitReasons": [
-        "Coincide con: rural.",
+        "Coincide con: docencia.",
         "Publicación oficial localizada en BDNS."
       ],
       "blockers": [
@@ -93521,7 +94425,7 @@
       ],
       "evidence": [
         {
-          "id": "BDNS-949440-official",
+          "id": "BDNS-949330-official",
           "source": "BDNS",
           "label": "Publicación oficial",
           "date": "2026-12-17",
@@ -93530,7 +94434,7 @@
         }
       ],
       "tags": [
-        "rural"
+        "docencia"
       ],
       "demo": false
     },
@@ -127098,6 +128002,183 @@
       ],
       "tags": [
         "turismo"
+      ],
+      "demo": false
+    },
+    {
+      "id": "boe-boe-a-2026-27357",
+      "title": "Resolución de 21 de diciembre de 2026, de la Dirección de la Agencia Estatal Comisión Española para la Lucha Antidopaje en el Deporte, por la que se declara desierta la convocatoria de libre designación, efectuada por Resolución de 19 de octubre de 2026.",
+      "issuer": "Procedimientos de libre designación",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-27357",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27357",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 42,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: por clasificar.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-27357-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27357"
+        }
+      ],
+      "tags": [
+        "por clasificar"
+      ],
+      "demo": false
+    },
+    {
+      "id": "boe-boe-a-2026-27369",
+      "title": "Resolución de 18 de diciembre de 2026, de la Dirección General de la Función Pública, por la que se publica la convocatoria para la provisión de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
+      "issuer": "Procedimientos de libre designación",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-27369",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27369",
+      "kind": "subvención",
+      "territory": "España",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 42,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: por clasificar.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-27369-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27369"
+        }
+      ],
+      "tags": [
+        "por clasificar"
+      ],
+      "demo": false
+    },
+    {
+      "id": "boe-boe-a-2026-27407",
+      "title": "Resolución de 17 de diciembre de 2026, de la Secretaría General del Tesoro y Financiación Internacional, por la que se publica el tipo de interés efectivo anual para el primer trimestre natural del año 2027, a efectos de calificar tributariamente a determinados activos financieros.",
+      "issuer": "Deuda del Estado",
+      "source": "BOE",
+      "sourceRef": "BOE-A-2026-27407",
+      "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27407",
+      "kind": "financiación",
+      "territory": "España",
+      "publishedAt": "2026-12-28",
+      "deadline": "2026-12-28",
+      "deadlineVerified": false,
+      "amount": 0,
+      "aidIntensity": "Cuantía y condiciones por verificar",
+      "score": 42,
+      "state": "nueva",
+      "summary": "Disposición detectada en el sumario diario del BOE. Plazo, beneficiarios y cuantía deben extraerse del texto oficial.",
+      "fitReasons": [
+        "Coincide con: por clasificar.",
+        "Publicación oficial localizada en BOE."
+      ],
+      "blockers": [
+        "Confirmar beneficiarios, gastos elegibles e incompatibilidades en las bases."
+      ],
+      "requirements": [
+        {
+          "id": "BOE-beneficiary",
+          "label": "Confirmar beneficiario y actividad elegible",
+          "state": "pendiente",
+          "evidence": "Revisar bases oficiales"
+        },
+        {
+          "id": "BOE-tax",
+          "label": "Estar al corriente con Hacienda y Seguridad Social",
+          "state": "desconocido",
+          "evidence": "Verificar antes de solicitar"
+        },
+        {
+          "id": "BOE-deadline",
+          "label": "Confirmar plazo y forma de presentación",
+          "state": "pendiente",
+          "evidence": "Abrir disposición"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "BOE-BOE-A-2026-27407-official",
+          "source": "BOE",
+          "label": "Publicación oficial",
+          "date": "2026-12-28",
+          "verified": true,
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27407"
+        }
+      ],
+      "tags": [
+        "por clasificar"
       ],
       "demo": false
     },
